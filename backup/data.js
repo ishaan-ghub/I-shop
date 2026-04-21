@@ -1,4 +1,4 @@
-datas = [
+const datas = [
     {
       "id": 1,
       "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
@@ -241,4 +241,4 @@ datas = [
     }
   ]
 
-  module.exports = datas
+  export default datas

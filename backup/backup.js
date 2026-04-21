@@ -1,16 +1,16 @@
 // require('dotenv').config();
-const express = require('express')
-const cors = require('cors');
+import express, { json, urlencoded } from 'express';
+import cors from 'cors';
 const app = express()
-const datas = require('./data')
+import datas from './data.js';
 
 app.use(cors())
-app.use(express.json())
-app.use(express.urlencoded({extended:true}))
+app.use(json())
+app.use(urlencoded({extended:true}))
 
-app.get("/backupAPI",async (req, res)=>{
+app.get("/backupAPI", (_req, res)=>{
     try {
-        const response = await datas
+        const response = datas
         res.json(response)
     } catch (error) {
         res.json("no data found")
